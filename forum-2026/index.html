@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Forum des associations 2026 : programme, stands et contact.">
+  <title>Forum des associations 2026 · Fédération des associations</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- US-1 : En-tête & navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo">Forum<span>2026</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">☰</button>
+      <nav id="menu" class="nav" aria-label="Navigation principale">
+        <a href="#programme">Programme</a>
+        <a href="#stands">Stands</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- US-1 : Accueil -->
+    <section id="accueil" class="hero">
+      <div class="container">
+        <p class="eyebrow">Fédération des associations</p>
+        <h1>Forum des associations 2026</h1>
+        <p class="hero-meta">
+          <strong>Mercredi 16 décembre 2026</strong> · 10 h – 17 h · Hall principal du campus
+        </p>
+        <p class="hero-text">Venez rencontrer les associations du campus : sport, culture, solidarité, tech, environnement… Trouvez celle qui vous ressemble.</p>
+        <div class="countdown" id="countdown" aria-live="polite"></div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programme">Voir le programme</a>
+          <a class="btn btn-ghost" href="#stands">Découvrir les stands</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- US-2 : Programme -->
+    <section id="programme" class="section">
+      <div class="container">
+        <h2>Programme de la journée</h2>
+        <div class="filters" role="group" aria-label="Filtrer le programme">
+          <button class="chip is-active" data-type="tous">Tout</button>
+          <button class="chip" data-type="Conférence">Conférences</button>
+          <button class="chip" data-type="Atelier">Ateliers</button>
+          <button class="chip" data-type="Animation">Animations</button>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- US-3 : Stands -->
+    <section id="stands" class="section section-alt">
+      <div class="container">
+        <h2>Les stands</h2>
+        <div class="stand-tools">
+          <label for="search" class="sr-only">Rechercher une association</label>
+          <input type="search" id="search" placeholder="Rechercher une association…">
+          <label for="category" class="sr-only">Catégorie</label>
+          <select id="category">
+            <option value="toutes">Toutes les catégories</option>
+          </select>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <ul class="stand-grid" id="stand-grid"></ul>
+      </div>
+    </section>
+
+    <!-- US-4 : Contact -->
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <p>Une question sur le forum, envie de tenir un stand l'an prochain ? Écrivez-nous.</p>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="nom">Nom *</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" required>
+            <p class="error" id="nom-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">E-mail *</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <p class="error" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="sujet">Sujet *</label>
+            <select id="sujet" name="sujet" required>
+              <option value="">Choisir…</option>
+              <option>Question sur le forum</option>
+              <option>Tenir un stand</option>
+              <option>Devenir bénévole</option>
+              <option>Autre</option>
+            </select>
+            <p class="error" id="sujet-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message * <small>(20 caractères min.)</small></label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Fédération des associations · Projet CampusLink</p>
+    </div>
+  </footer>
+
+  <script src="data/programme.js"></script>
+  <script src="data/stands.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/programme.js"></script>
+  <script src="js/stands.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

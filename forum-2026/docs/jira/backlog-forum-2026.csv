@@ -1,0 +1,66 @@
+Summary,Issue Type,Priority,Story Points,Labels,Description
+"US-1 · Accueil et navigation",Story,High,3,forum-2026,"En tant que visiteur, je veux voir immédiatement la date, l'heure et le lieu du forum et naviguer entre les sections afin de trouver rapidement l'information.
+
+Critères d'acceptation :
+- Le bandeau d'accueil affiche : 16/12/2026, 10 h – 17 h, Hall principal
+- Un compte à rebours indique les jours / heures / minutes restants
+- Le menu contient Programme, Stands, Contact et chaque lien amène à la bonne section
+- Le menu reste visible en haut de page au défilement
+
+Fichiers : index.html (header + hero), js/main.js, css (sections Header / Hero)
+Branche : feature/US-1-accueil"
+"US-2 · Programme de la journée",Story,High,5,forum-2026,"En tant que visiteur, je veux consulter le programme horaire et le filtrer par type afin de planifier ma venue.
+
+Critères d'acceptation :
+- Les créneaux sont affichés dans l'ordre chronologique (heure début – fin, titre, type, lieu, description)
+- Les boutons Tout / Conférences / Ateliers / Animations filtrent la liste
+- Le filtre actif est visuellement mis en évidence
+- Les données sont dans data/programme.js (modifiables sans toucher au code d'affichage)
+
+Fichiers : data/programme.js, js/programme.js, section #programme
+Branche : feature/US-2-programme"
+"US-3 · Liste des stands",Story,High,5,forum-2026,"En tant que visiteur, je veux voir la liste des associations présentes avec leur numéro de stand et pouvoir chercher par nom ou catégorie afin de trouver celles qui m'intéressent.
+
+Critères d'acceptation :
+- Chaque stand affiche : numéro, nom, catégorie, description
+- La recherche filtre en direct par nom ou description (insensible aux accents et majuscules)
+- Le menu déroulant filtre par catégorie ; les catégories sont générées depuis les données
+- Le nombre de résultats est affiché ; un message apparaît si aucun résultat
+
+Fichiers : data/stands.js, js/stands.js, section #stands
+Branche : feature/US-3-stands"
+"US-4 · Formulaire de contact",Story,High,5,forum-2026,"En tant que visiteur, je veux envoyer un message à la Fédération afin de poser une question ou proposer un stand.
+
+Critères d'acceptation :
+- Champs : nom, e-mail, sujet (liste), message — tous obligatoires
+- Validation : e-mail au bon format, message ≥ 20 caractères ; erreurs affichées sous chaque champ
+- Envoi impossible tant qu'un champ est invalide ; le focus va sur le premier champ en erreur
+- Message de confirmation après envoi et réinitialisation du formulaire
+
+Fichiers : section #contact, js/contact.js
+Branche : feature/US-4-contact"
+"US-5 · Responsive et accessibilité",Story,Medium,3,forum-2026,"En tant que visiteur sur mobile ou utilisant le clavier, je veux un site lisible et utilisable afin d'accéder à l'information quel que soit mon support.
+
+Critères d'acceptation :
+- Affichage correct à 375 px, 768 px et 1280 px de large
+- Menu burger sous 720 px
+- Navigation complète au clavier avec focus visible ; lien « Aller au contenu »
+- Score Lighthouse Accessibilité ≥ 90
+
+Fichiers : css/style.css (Responsive), attributs ARIA
+Branche : feature/US-5-responsive-a11y"
+"US-6 · Mise en ligne du site",Story,Medium,2,forum-2026,"En tant que client, je veux que le site soit accessible par une URL publique afin de la partager aux étudiants.
+
+Critères d'acceptation :
+- Le site est déployé sur GitHub Pages (ou Netlify) depuis la branche main
+- L'URL est notée dans le README et sur la page Confluence d'accueil
+- Toutes les sections fonctionnent sur la version en ligne
+
+Branche : chore/US-6-deploiement"
+"US-7 · Mise en place du dépôt et du board",Task,Highest,1,forum-2026,"Préparer l'environnement de l'équipe.
+
+Critères d'acceptation :
+- Dépôt GitHub créé, membres invités, protection de main (PR obligatoire, 1 relecture)
+- Board Jira avec le sprint « Forum » et les stories importées
+- Espace Confluence créé avec les pages modèles
+- Canal Slack/Teams de la squad créé et enseignant invité"
