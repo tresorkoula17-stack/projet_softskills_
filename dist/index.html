@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Forum des associations</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar"><a class="brand" href="#">✳ <span>Le Forum des associations</span></a><nav aria-label="Navigation principale"><a href="#annuaire">Annuaire</a><a href="#programme">Programme</a><a href="#visite">Ma visite</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="date">Mercredi 16 décembre 2026 · Édition de démonstration</p>
+<h1>Rencontrez les<br>associations près de chez vous.</h1>
+<p>Découvrez les stands, repérez les animations et préparez votre visite.</p>
+<a class="button" href="#annuaire">Explorer les associations</a>
+</div></section>
+<div class="wrap">
+<section id="annuaire" aria-labelledby="titre-annuaire">
+<h2 id="titre-annuaire">Annuaire des associations</h2>
+<p>Les associations, stands et horaires ci-dessous sont fictifs.</p>
+<div class="filters"><label>Rechercher une association<input id="search" type="search" placeholder="Nom, activité ou stand"></label><label>Thème<select id="theme"><option value="">Tous les thèmes</option><option>Culture</option><option>Environnement</option><option>Solidarité</option><option>Sport</option></select></label></div>
+<p id="count" role="status"></p><div id="cards" class="grid"></div>
+</section>
+<section id="programme" aria-labelledby="titre-programme">
+<h2 id="titre-programme">Programme</h2>
+<ol class="schedule">
+<li><time datetime="10:00">10 h 00</time><div><strong>Ouverture du forum</strong><br>Accueil et présentation des stands</div></li>
+<li><time datetime="11:00">11 h 00</time><div><strong>Atelier réparation à vélo</strong><br>Les Roues Libres · Stand B01</div></li>
+<li><time datetime="14:00">14 h 00</time><div><strong>Initiation au théâtre d’improvisation</strong><br>Scène Ouverte · Stand A02</div></li>
+<li><time datetime="16:00">16 h 00</time><div><strong>Rencontre avec des bénévoles</strong><br>Les Voisins Solidaires · Stand A01</div></li>
+</ol>
+</section>
+<section id="visite" aria-labelledby="titre-visite">
+<h2 id="titre-visite">Ma visite</h2>
+<p>Vos stands favoris sont enregistrés dans ce navigateur.</p>
+<p id="storage-status" role="status"></p>
+<ul id="saved"></ul>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Le Forum des associations · Projet de groupe</div></footer>
+</body>
+</html>
